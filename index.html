@@ -1,0 +1,162 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NovaSkill · План отдела продаж</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f5fa;color:#161a35;font:16px/1.45 Arial,sans-serif;font-variant-numeric:tabular-nums}main{max-width:1190px;margin:auto;padding:0 28px 36px}header,.row,nav,.nums{display:flex;align-items:center;justify-content:space-between;gap:14px}header{height:80px}strong{font-size:23px;letter-spacing:-1px}header strong:before{content:'✳';color:#5443ee;margin-right:7px;font-size:29px;vertical-align:middle}small,p,footer{color:#5a6078;font-size:14px}h1,h2,p{margin:0}h1{font-size:clamp(34px,4.4vw,61px);line-height:1.02;letter-spacing:-.05em;margin:20px 0}h2{font-size:25px;letter-spacing:-.04em;line-height:1.15}section,article,dialog{padding:30px;border:1px solid #e3e4ed;border-radius:23px;background:white}section,.grid{margin-bottom:18px}.hero{position:relative;overflow:hidden;background:#222052;color:white;border:none;padding:42px}.hero p{color:#e5e4ff;max-width:490px;font-size:17px}.hero>div{position:relative;z-index:1}.hero svg{position:absolute;right:-4%;height:110%;top:-4%;width:48%}label,.tag{font-size:12px;letter-spacing:1.4px;text-transform:uppercase;font-weight:bold}.tag{color:#c0baff}button{cursor:pointer;border:0;font:inherit;font-weight:600;padding:13px 18px;border-radius:12px;background:#caff82;color:#171633;transition:.2s}button:hover{filter:brightness(.93)}.hero button{margin-top:25px}.grid{display:grid;grid-template-columns:1.15fr 1fr;gap:18px}nav{background:#f0f1f7;padding:4px;gap:2px;border-radius:13px}nav button{background:transparent;font-size:14px;padding:11px 14px;color:#565b74}button[aria-pressed=true]{background:#5646e7;color:white}.nums{align-items:start;margin:23px 0;justify-content:flex-start;gap:9%}b{display:block;font-size:38px;line-height:1.2;letter-spacing:-.05em}.nums div{flex:1}.bar{display:grid;grid-template-columns:60px 1fr 35px;align-items:center;gap:10px;margin:13px 0;font-size:14px}.track{background:#f0f0fa;border-radius:6px;overflow:hidden}i{display:block;height:23px;background:#c6c1fa;border-radius:6px;transition:width .4s}.active i,#funnel i{background:#5948ed}.active{font-weight:bold;color:#5140d7}article p,section>p{margin-top:18px}.note{background:#f2f1ff;color:#403493;padding:16px;border-radius:13px}.line{border-top:1px solid #e7e7ef;margin-top:16px;padding-top:16px}#funnel .row{margin:20px 0 6px;font-size:15px}#funnel i{height:16px}#funnel .row span{font-weight:bold}input{width:100%;accent-color:#5747ea;height:36px;cursor:pointer;margin:8px 0}output{font-size:36px;font-weight:bold;color:#5546df}#status{padding:15px;border-radius:12px;font-weight:bold}summary{cursor:pointer;padding:14px 0;font-weight:bold}dialog{width:min(500px,94vw);color:inherit}dialog::backdrop{background:#16163699}dialog p{margin:20px 0;font-size:16px}footer{text-align:center}article{min-width:0}section,article{animation:enter .45s ease-out}@keyframes enter{from{transform:translateY(10px);opacity:.4}}@media(max-width:850px){.grid{grid-template-columns:1fr}.hero svg{opacity:.35}.hero p{max-width:80%}}@media(max-width:620px){main{padding:0 12px 24px}header{height:64px}header small{font-size:12px}strong{font-size:19px}section,article,.hero{padding:20px;border-radius:18px}.hero{padding-top:27px}.hero p{max-width:none;font-size:15px}.hero svg{height:145px;width:48%;right:-10%;top:auto;bottom:-12%;opacity:.55}.hero button{font-size:14px}.row.top{align-items:stretch;flex-direction:column}nav button{flex:1;padding:12px 6px}.nums{gap:9px}.nums small{font-size:12px;display:block}b{font-size:29px}h2{font-size:23px}.grid,section{gap:12px;margin-bottom:12px}.tag,label{font-size:10px}}@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+html{scroll-behavior:smooth;scroll-padding-top:30px}
+body{background:#fbfbfa;color:#111;font-family:"Segoe UI",Arial,sans-serif;font-weight:400}
+main{max-width:1370px;padding:0 5% 44px}
+header{border-bottom:1px solid #191919;height:78px}
+header strong{display:flex;align-items:center;font-size:25px;letter-spacing:-1.3px}
+header strong:before{content:"";background:repeating-linear-gradient(90deg,#111 0 5px,transparent 5px 8px);transform:skew(-22deg);width:29px;height:23px;margin:0 12px 0 4px}
+.links{display:flex;gap:32px}a{color:inherit;text-decoration:none;font-size:14px}a:hover{text-decoration:underline}
+section,article,.hero{padding:0;background:none;border:none;border-radius:0;color:#101010;margin:0}
+section,.grid{border-bottom:1px solid #171717;margin:0;padding:56px 0}
+.grid{gap:0;grid-template-columns:1fr 1fr}
+article:first-child{padding-right:9%;border-right:1px solid #ccc}article+article{padding-left:9%}
+.hero{display:grid;grid-template-columns:54% 46%;align-items:center;padding:70px 0 76px;overflow:visible;border-bottom:1px solid}
+.hero svg{position:static;width:100%;height:auto;opacity:1;grid-column:2;grid-row:1}
+.hero>div{grid-column:1;grid-row:1}
+.tag,label,header small,footer{font:12px/1.5 Consolas,"Courier New",monospace;letter-spacing:1.2px;text-transform:uppercase;color:#222}
+h1,h2,b,output,.row strong{font-family:"Segoe UI Light","Segoe UI",Arial,sans-serif;font-weight:300}
+h1{font-size:clamp(55px,6.1vw,91px);line-height:.99;letter-spacing:-.049em;margin:25px 0}
+h1 em{display:block;font:italic 1.02em/.99 Georgia,serif;letter-spacing:-.055em}
+h2{font-size:clamp(31px,3.1vw,48px);letter-spacing:-.045em}
+p,small,.hero p{color:#414141}p{font-size:16px;line-height:1.55;max-width:82ch}.hero p{font-size:18px;max-width:min(92%,480px);line-height:1.47}
+button,button[aria-pressed=true]{border-radius:4px;background:#111;color:white;font-size:15px;font-weight:400;padding:14px 21px}
+button:hover{background:#353535}nav{padding:0;gap:4px;background:none;border-radius:0}
+nav button,nav button[aria-pressed=true]{font-size:14px;padding:11px 17px;border:1px solid #bcbcbc}
+nav button{color:#161616;border-radius:4px}nav button:hover{background:#eee}
+.hero button{margin-top:28px}
+.nums{gap:0;margin:34px 0}.nums div+div{padding-left:6%;border-left:1px solid #ccc}
+b{font-size:clamp(45px,4.7vw,72px);margin-bottom:6px;line-height:1.05}small{font-size:15px}
+.bar{margin:18px 0;gap:20px}.track,i,.active i,#funnel i{border-radius:0}.track{background:#eaeae8}i{background:#999;height:24px}.active i,#funnel i,article>.track i{background:#111}#funnel i{height:12px}
+.active,output{color:#111}.note,#status{background:#ededeb;color:#141414;border-radius:3px;padding:17px 20px}
+.note{font:italic 20px/1.4 Georgia,serif;margin-top:28px}
+input{accent-color:#111}.line{border-color:#ccc}dialog{border-radius:4px;background:#fbfbfa;color:black}dialog::backdrop{background:#0008}
+footer{padding-top:30px;font-size:11px}summary{font-weight:500}
+@media(max-width:900px){.grid{grid-template-columns:1fr;padding:0}article:first-child,article+article{border:0;padding:38px 0}article:first-child{border-bottom:1px solid #bbb}.hero{padding:46px 0}.hero p{font-size:16px}.links{display:none}}
+@media(max-width:700px){header{height:64px}header small{font-size:10px;letter-spacing:.4px}header strong{font-size:20px}header strong:before{height:19px;width:21px;margin-right:8px}.hero{display:flex;flex-direction:column-reverse;gap:30px;padding:34px 0 26px}.hero svg{width:92%;max-width:380px}.hero>div{width:100%}h1{font-size:clamp(48px,13vw,71px);margin:18px 0}.hero p{max-width:100%}.hero button{margin-top:20px}.tag,label{font-size:11px}section{padding:35px 0}.nums{margin:25px 0}.nums div+div{padding-left:10px}.nums div{padding-right:5px}.nums div:last-child{padding-right:0}b{font-size:36px}small{font-size:14px}nav button,nav button[aria-pressed=true]{padding:11px 6px;flex:1;font-size:13px}.note{font-size:18px}p{font-size:15px}.row.top{align-items:stretch;flex-direction:column}.bar{gap:12px}.hero button{font-size:14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(max-width:700px){.hero svg{width:100%}#art text[font-size="13"]{font-size:17px;letter-spacing:0}}
+.spread{display:grid;grid-template-columns:1fr 1fr;gap:7%;align-items:center}
+.tag{display:block;margin-bottom:20px;line-height:1.6}
+.decision{padding:46px 0}.decision h1{margin:0;font-size:clamp(52px,5.8vw,86px)}
+.spread p{font-size:17px;margin-top:15px}.decision p:first-child{margin:0}
+#team{padding:32px 0}#team h2{font-size:clamp(44px,4.7vw,70px);line-height:1.04}
+#team em{display:block;font:italic 1em Georgia,serif}
+#art{display:block;width:86%;max-width:450px;justify-self:center}
+.timing .grid{padding:0 0 18px;border:0}
+.spread button[onclick]{margin-top:14px}
+@media(max-width:900px){.timing article:first-child{padding-top:0}}
+@media(max-width:760px){.spread{grid-template-columns:1fr;gap:22px}.tag{font-size:11px;margin-bottom:14px}.decision{padding:30px 0}.decision h1{font-size:clamp(43px,12vw,62px)}.spread p{font-size:16px;margin-top:12px}#team h2{font-size:clamp(37px,10vw,50px)}#art{width:100%}#types{margin-top:0!important}}
+
+html{scroll-padding-top:0}section{scroll-margin-top:75px;outline:none;animation:none}
+header{position:sticky;top:0;z-index:5;height:74px;background:#fbfbfa;border:0;box-shadow:0 0 0 100vmax #fbfbfa;clip-path:inset(0 -100vmax);overflow:visible}
+#chapters{gap:clamp(10px,2vw,32px);display:flex;background:none}
+#chapters a{display:flex;align-items:baseline;gap:6px;padding:14px 0;color:#565656;transition:color .2s;white-space:nowrap}
+#chapters span,#toc{font:12px Consolas,monospace}
+#chapters a[aria-current],#chapters a:hover{color:black;text-decoration:none;box-shadow:inset 0 -2px currentColor}
+#chapters a[aria-current]{font-weight:600}
+#progress{position:absolute;bottom:0;left:0;width:100%;height:2px;background:black;transform:scaleX(0);transform-origin:left}
+#pager{display:none}
+#answer,#speed{background:#101010;box-shadow:0 0 0 100vmax #101010;clip-path:inset(0 -100vmax);color:white;border:none;padding:clamp(52px,6vw,96px) 0}
+#answer .tag,#speed .tag{color:#bababa;margin-bottom:35px}
+#answer .spread{align-items:start;gap:6%;grid-template-columns:1.12fr 1fr}
+#answer h1{font-size:clamp(50px,6.55vw,98px);letter-spacing:-.055em;margin-top:22px}
+#answer p,#speed p,#speed small{color:#dadada}
+#answer .question{font-size:clamp(19px,1.7vw,25px);max-width:22em;color:white;line-height:1.32}
+#answer .cta,.jump{display:inline-flex;align-items:center;margin-top:26px;gap:30px}
+#answer .cta{background:white;color:black;border-radius:4px;padding:12px 19px;font-size:15px}
+.cta span{font-size:20px;transition:transform .25s}.cta:hover{text-decoration:none}.cta:hover span{transform:translateY(4px)}
+.jump{border-bottom:1px solid;padding-bottom:4px}.jump:hover{text-decoration:none;border-bottom-style:dashed}
+#speed article{color:white}#speed .track{background:#444}#speed .track i{background:white}#speed .line,#speed article{border-color:#484848}
+#team{padding:52px 0}#team svg{width:95%}#speed summary{color:white}
+#status{transition:background .25s}#status[data-state="low"]{background:black;color:white}#status[data-state="high"]{border:1px dashed black;background:none}
+@media(max-width:970px){
+ header{height:64px;clip-path:none;box-shadow:none}
+ header:before{content:"";position:absolute;inset:0 -5.55%;background:#fbfbfa;z-index:-1}
+ section{scroll-margin-top:64px}
+ #pager{display:flex;align-items:center;touch-action:pan-y;gap:0}
+ #pager button{background:none;padding:0;width:40px;height:44px;color:black;font-size:21px}
+ #pager #toc{width:110px;font-size:12px}
+ #toc:after{content:" ▾"}#pager button:disabled{opacity:.25}
+ #chapters{display:none;position:absolute;left:-5.55%;right:-5.55%;top:100%;padding:6px 6% 16px;background:#fbfbfa;box-shadow:0 15px 20px #0002;border-radius:0}
+ #chapters.open{display:grid;grid-template-columns:1fr 1fr;gap:5px 18px}
+ #answer h1{font-size:5.9vw}
+}
+@media(max-width:760px){
+ #answer .spread{grid-template-columns:1fr;gap:24px}#answer,#speed,#team{padding:34px 0}
+ #answer h1{font-size:clamp(41px,12.6vw,70px);margin-top:17px}
+ #answer .tag,#speed .tag{margin-bottom:21px}
+ #answer .question{font-size:18px}#answer .cta{margin-top:20px}
+ #answer p{line-height:1.45}#speed .grid{padding:0}
+ #team svg{width:100%}header{gap:4px}
+}
+@media(max-width:365px){#pager button{width:32px}#pager #toc{width:103px}header strong{font-size:18px}}
+@media(prefers-reduced-motion:no-preference){
+ @keyframes draw{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+ @keyframes lift{from{opacity:0;translate:0 14px}to{opacity:1;translate:0 0}}
+ #answer h1,#answer .spread>div+div{animation:lift .65s ease-out both}
+ #answer .spread>div+div{animation-delay:.12s}
+ .seen .track i{transform-origin:left;animation:draw .55s cubic-bezier(.2,.8,.3,1) both}
+ .seen #art g{animation:lift .48s ease-out both;animation-delay:var(--delay)}
+}
+</style>
+<main><header><strong>NovaSkill</strong>
+<div id="pager"><button id="back" aria-label="Предыдущий раздел">←</button><button id="toc" aria-expanded="false" aria-controls="chapters">01 Решение</button><button id="next" aria-label="Следующий раздел">→</button></div>
+<nav id="chapters" aria-label="Разделы отчёта"><a href="#answer"><span>01</span>Решение</a><a href="#team"><span>02</span>Команда</a><a href="#traffic"><span>03</span>Динамика</a><a href="#speed"><span>04</span>Нагрузка</a><a href="#sales"><span>05</span>Воронка</a><a href="#plan"><span>06</span>Расчёт</a></nav><div id="progress"></div></header>
+
+<section tabindex="-1" id="answer"  class="decision"><span class="tag">01 / Решение　 ·　 Июнь — август 2026</span>
+<div class="spread"><div><p class="question">Стоит ли переходить от аутсорсинга к своему отделу продаж?</p><h1>Да, переходить <em>поэтапно.</em></h1></div><div><p>Начните с вечерней смены — на неё приходится 64% контактов. Сейчас лишь 6% всех клиентов получают ответ за 15 минут.</p><p>Передайте своей команде весь обычный поток, когда доля быстрых ответов вырастет, а доля полных оплат за 14 дней не снизится. На дни запусков оставьте подрядчика.</p><a class="cta" href="#team">Какой штат нужен <span>↓</span></a></div></div></section>
+<section tabindex="-1"  id="team" class="spread"><div><span class="tag">02 / Штат отдела</span><h2>12 менеджеров <em>с резервом</em></h2><p>Ежедневно нужны 7 человек в смене. При графике 5/2 минимум — 10 в штате. Ещё двоих рекомендуем на подмену и усиление вечера.</p><a class="jump" href="#plan">Проверить свой сценарий　↘</a></div><svg viewBox="0 0 510 398" role="img" aria-label="7 в смене, 10 в штате, 12 с резервом" id="art"><g transform="translate(90 300)" stroke="black" stroke-width="1.3" stroke-linejoin="round"><path d="M-78 0 0 -33 78 0 0 33Z" fill="#fbfbfa"/><path d="M-78 0 0 33V44L-78 11Z" fill="black"/><path d="M0 33 78 0V11L0 44Z" fill="white"/></g><g transform="translate(90 281)" stroke="black" stroke-width="1.3" stroke-linejoin="round"><path d="M-78 0 0 -33 78 0 0 33Z" fill="#fbfbfa"/><path d="M-78 0 0 33V44L-78 11Z" fill="black"/><path d="M0 33 78 0V11L0 44Z" fill="white"/></g><g transform="translate(90 262)" stroke="black" stroke-width="1.3" stroke-linejoin="round"><path d="M-78 0 0 -33 78 0 0 33Z" fill="#fbfbfa"/><path d="M-78 0 0 33V44L-78 11Z" fill="black"/><path d="M0 33 78 0V11L0 44Z" fill="white"/></g><g transform="translate(90 243)" stroke="black" stroke-width="1.3" stroke-linejoin="round"><path d="M-78 0 0 -33 78 0 0 33Z" fill="#fbfbfa"/><path d="M-78 0 0 33V44L-78 11Z" fill="black"/><path d="M0 33 78 0V11L0 44Z" fill="white"/></g><g transform="translate(90 224)" stroke="black" stroke-width="1.3" stroke-linejoin="round"><path d="M-78 0 0 -33 78 0 0 33Z" fill="#fbfbfa"/><path d="M-78 0 0 33V44L-78 11Z" fill="black"/><path d="M0 33 78 0V11L0 44Z" fill="white"/></g><g transform="translate(90 205)" stroke="black" stroke-width="1.3" stroke-linejoin="round"><path d="M-78 0 0 -33 78 0 0 33Z" fill="#fbfbfa"/><path d="M-78 0 0 33V44L-78 11Z" fill="black"/><path d="M0 33 78 0V11L0 44Z" fill="white"/></g><g transform="translate(90 186)" stroke="black" stroke-width="1.3" stroke-linejoin="round"><path d="M-78 0 0 -33 78 0 0 33Z" fill="#fbfbfa"/><path d="M-78 0 0 33V44L-78 11Z" fill="black"/><path d="M0 33 78 0V11L0 44Z" fill="white"/></g><text x="90" y="139" text-anchor="middle" font-size="38">7</text><text x="90" y="377" text-anchor="middle" font-size="13" font-family="monospace" letter-spacing="1">В СМЕНЕ</text><g transform="translate(255 300)" stroke="black" stroke-width="1.3" stroke-linejoin="round"><path d="M-78 0 0 -33 78 0 0 33Z" fill="#fbfbfa"/><path d="M-78 0 0 33V44L-78 11Z" fill="black"/><path d="M0 33 78 0V11L0 44Z" fill="white"/></g><g transform="translate(255 281)" stroke="black" stroke-width="1.3" stroke-linejoin="round"><path d="M-78 0 0 -33 78 0 0 33Z" fill="#fbfbfa"/><path d="M-78 0 0 33V44L-78 11Z" fill="black"/><path d="M0 33 78 0V11L0 44Z" fill="white"/></g><g transform="translate(255 262)" stroke="black" stroke-width="1.3" stroke-linejoin="round"><path d="M-78 0 0 -33 78 0 0 33Z" fill="#fbfbfa"/><path d="M-78 0 0 33V44L-78 11Z" fill="black"/><path d="M0 33 78 0V11L0 44Z" fill="white"/></g><g transform="translate(255 243)" stroke="black" stroke-width="1.3" stroke-linejoin="round"><path d="M-78 0 0 -33 78 0 0 33Z" fill="#fbfbfa"/><path d="M-78 0 0 33V44L-78 11Z" fill="black"/><path d="M0 33 78 0V11L0 44Z" fill="white"/></g><g transform="translate(255 224)" stroke="black" stroke-width="1.3" stroke-linejoin="round"><path d="M-78 0 0 -33 78 0 0 33Z" fill="#fbfbfa"/><path d="M-78 0 0 33V44L-78 11Z" fill="black"/><path d="M0 33 78 0V11L0 44Z" fill="white"/></g><g transform="translate(255 205)" stroke="black" stroke-width="1.3" stroke-linejoin="round"><path d="M-78 0 0 -33 78 0 0 33Z" fill="#fbfbfa"/><path d="M-78 0 0 33V44L-78 11Z" fill="black"/><path d="M0 33 78 0V11L0 44Z" fill="white"/></g><g transform="translate(255 186)" stroke="black" stroke-width="1.3" stroke-linejoin="round"><path d="M-78 0 0 -33 78 0 0 33Z" fill="#fbfbfa"/><path d="M-78 0 0 33V44L-78 11Z" fill="black"/><path d="M0 33 78 0V11L0 44Z" fill="white"/></g><g transform="translate(255 167)" stroke="black" stroke-width="1.3" stroke-linejoin="round"><path d="M-78 0 0 -33 78 0 0 33Z" fill="#fbfbfa"/><path d="M-78 0 0 33V44L-78 11Z" fill="black"/><path d="M0 33 78 0V11L0 44Z" fill="white"/></g><g transform="translate(255 148)" stroke="black" stroke-width="1.3" stroke-linejoin="round"><path d="M-78 0 0 -33 78 0 0 33Z" fill="#fbfbfa"/><path d="M-78 0 0 33V44L-78 11Z" fill="black"/><path d="M0 33 78 0V11L0 44Z" fill="white"/></g><g transform="translate(255 129)" stroke="black" stroke-width="1.3" stroke-linejoin="round"><path d="M-78 0 0 -33 78 0 0 33Z" fill="#fbfbfa"/><path d="M-78 0 0 33V44L-78 11Z" fill="black"/><path d="M0 33 78 0V11L0 44Z" fill="white"/></g><text x="255" y="82" text-anchor="middle" font-size="38">10</text><text x="255" y="377" text-anchor="middle" font-size="13" font-family="monospace" letter-spacing="1">МИНИМУМ</text><g transform="translate(420 300)" stroke="black" stroke-width="1.3" stroke-linejoin="round"><path d="M-78 0 0 -33 78 0 0 33Z" fill="#fbfbfa"/><path d="M-78 0 0 33V44L-78 11Z" fill="black"/><path d="M0 33 78 0V11L0 44Z" fill="white"/></g><g transform="translate(420 281)" stroke="black" stroke-width="1.3" stroke-linejoin="round"><path d="M-78 0 0 -33 78 0 0 33Z" fill="#fbfbfa"/><path d="M-78 0 0 33V44L-78 11Z" fill="black"/><path d="M0 33 78 0V11L0 44Z" fill="white"/></g><g transform="translate(420 262)" stroke="black" stroke-width="1.3" stroke-linejoin="round"><path d="M-78 0 0 -33 78 0 0 33Z" fill="#fbfbfa"/><path d="M-78 0 0 33V44L-78 11Z" fill="black"/><path d="M0 33 78 0V11L0 44Z" fill="white"/></g><g transform="translate(420 243)" stroke="black" stroke-width="1.3" stroke-linejoin="round"><path d="M-78 0 0 -33 78 0 0 33Z" fill="#fbfbfa"/><path d="M-78 0 0 33V44L-78 11Z" fill="black"/><path d="M0 33 78 0V11L0 44Z" fill="white"/></g><g transform="translate(420 224)" stroke="black" stroke-width="1.3" stroke-linejoin="round"><path d="M-78 0 0 -33 78 0 0 33Z" fill="#fbfbfa"/><path d="M-78 0 0 33V44L-78 11Z" fill="black"/><path d="M0 33 78 0V11L0 44Z" fill="white"/></g><g transform="translate(420 205)" stroke="black" stroke-width="1.3" stroke-linejoin="round"><path d="M-78 0 0 -33 78 0 0 33Z" fill="#fbfbfa"/><path d="M-78 0 0 33V44L-78 11Z" fill="black"/><path d="M0 33 78 0V11L0 44Z" fill="white"/></g><g transform="translate(420 186)" stroke="black" stroke-width="1.3" stroke-linejoin="round"><path d="M-78 0 0 -33 78 0 0 33Z" fill="#fbfbfa"/><path d="M-78 0 0 33V44L-78 11Z" fill="black"/><path d="M0 33 78 0V11L0 44Z" fill="white"/></g><g transform="translate(420 167)" stroke="black" stroke-width="1.3" stroke-linejoin="round"><path d="M-78 0 0 -33 78 0 0 33Z" fill="#fbfbfa"/><path d="M-78 0 0 33V44L-78 11Z" fill="black"/><path d="M0 33 78 0V11L0 44Z" fill="white"/></g><g transform="translate(420 148)" stroke="black" stroke-width="1.3" stroke-linejoin="round"><path d="M-78 0 0 -33 78 0 0 33Z" fill="#fbfbfa"/><path d="M-78 0 0 33V44L-78 11Z" fill="black"/><path d="M0 33 78 0V11L0 44Z" fill="white"/></g><g transform="translate(420 129)" stroke="black" stroke-width="1.3" stroke-linejoin="round"><path d="M-78 0 0 -33 78 0 0 33Z" fill="#fbfbfa"/><path d="M-78 0 0 33V44L-78 11Z" fill="black"/><path d="M0 33 78 0V11L0 44Z" fill="white"/></g><g transform="translate(420 110)" stroke="black" stroke-width="1.3" stroke-linejoin="round"><path d="M-78 0 0 -33 78 0 0 33Z" fill="#fbfbfa"/><path d="M-78 0 0 33V44L-78 11Z" fill="black"/><path d="M0 33 78 0V11L0 44Z" fill="white"/></g><g transform="translate(420 91)" stroke="black" stroke-width="1.3" stroke-linejoin="round"><path d="M-78 0 0 -33 78 0 0 33Z" fill="#fbfbfa"/><path d="M-78 0 0 33V44L-78 11Z" fill="black"/><path d="M0 33 78 0V11L0 44Z" fill="white"/></g><text x="420" y="44" text-anchor="middle" font-size="38">12</text><text x="420" y="377" text-anchor="middle" font-size="13" font-family="monospace" letter-spacing="1">С РЕЗЕРВОМ</text></svg></section>
+<section tabindex="-1" id="traffic" ><span class="tag">03 / Динамика</span><div class="row top"><h2 id="flow">Поток обращений</h2><nav id="months" aria-label="Период"><button>Июнь</button><button>Июль</button><button>Август</button></nav></div>
+<div class="nums" aria-live="polite"><div><b id="warm"></b><small>тёплых контактов в день</small></div><div><b id="hot"></b><small>горячих заявок в день</small></div><div><b id="ratio"></b><small>контактов на одну заявку</small></div></div>
+<small>Тёплые контакты в день · с июня по выбранный месяц</small><div id="chart"></div><p class="note" id="growth"></p></section>
+
+<section tabindex="-1" id="speed"  class="timing"><span class="tag">04 / Нагрузка и скорость ответа</span><div class="grid"><article><h2>Вечерний пик</h2><div class="nums"><div><b>64%</b><small>контактов с 18:30 до 22:00</small></div><div><b>2 дня</b><small>длится пик запуска</small></div></div><div class="track"><i style="width:64%"></i></div><p>В день живого запуска приходит в среднем 420 контактов, максимум — 690. Рекорд горячих заявок за день — 86.</p><p class="line">Сместите начало части смен к вечеру. В дни запуска заранее выводите дополнительную команду.</p></article>
+<article><h2>Скорость ответа</h2><div class="nums"><div><b>8 ч 40 мин</b><small>медиана первого касания</small></div></div><div class="row line">За 15 минут <strong>6%</strong></div><div class="row line">За 3 рабочих часа <strong>34%</strong></div><p>На 65% сообщений первой отвечает только автоматика. Человек подключается позже или вовсе не отвечает.</p></article></div>
+<details class="line"><summary>Сравнить с текущим подрядчиком</summary><p>У подрядчика 12 менеджеров, в смене в среднем 9,2. За день на человека приходится 96 попыток звонка, 118 сообщений, 128 минут разговоров и 6,2 часа зафиксированной активности.</p><p>Проблема может быть в расписании и очереди. До полного перехода сравните скорость живого ответа и оплаты за 14 дней при сопоставимом потоке.</p></details></section>
+<section tabindex="-1" id="sales"  class="spread"><div><span class="tag">05 / Приоритет заявок</span><h2>Воронка продаж</h2><p>Из 100 обращений выбранного типа</p><p>Сначала обрабатывайте горячие заявки. За 14 дней до полной оплаты доходят 43 из 100 горячих заявок и только 7 из 100 тёплых контактов.</p></div><div><nav id="types" style="margin-top:15px" aria-label="Тип обращения"><button>Тёплые контакты</button><button>Горячие заявки</button></nav><div id="funnel" aria-live="polite"></div></div></section>
+<section tabindex="-1" id="plan"  class="spread"><div><span class="tag">06 / Калькулятор штата</span><h2 id="model">Сценарий смены</h2><p>Текущий поток требует 48 часов работы в день. Один менеджер даёт 7 полезных часов.</p><details class="line"><summary>Как рассчитан базовый штат</summary><p>48 ÷ 7 ≈ 6,86, поэтому ежедневно нужны 7 менеджеров. Для работы без выходных потребуется 49 смен в неделю. При графике 5/2 это 9,8 ставки с округлением вверх до 10. Если сотрудник работает 6 смен в неделю, достаточно 9 человек (49 ÷ 6 ≈ 8,17). В плане используется график 5/2.</p><p>Резерв в 20% — плановое допущение. В день запуска поток в среднем в 2,4 раза выше августовского, поэтому на пик заложена помощь подрядчика.</p></details><button onclick="document.querySelector('dialog').showModal()">Показать рекомендацию　↗</button></div><div><div class="row line"><label for="staff">Менеджеров в смене</label><output id="count">7</output></div><input id="staff" type="range" min="4" max="14" value="7"><div class="row"><small>4</small><small>14</small></div><div class="nums"><div><b id="hours"></b><small>часов на человека</small></div><div><b id="base"></b><small>человек в штате 5/2</small></div></div><div id="status" aria-live="polite"></div></div></section>
+<footer>NovaSkill · Учебные данные CRM, телефонии и платформы курса</footer></main>
+<dialog aria-labelledby="title"><h2 id="title">Начните с пилота</h2><p><em>1. Вечерняя смена.</em> Передайте своей команде вечерние обращения. Назначьте ответственного за горячие заявки и измеряйте время до первого ответа человека.</p><p><em>2. Весь поток.</em> Если доля ответов за 15 минут растёт, а доля оплат за 14 дней не падает, переводите обычный поток на свой отдел. Подрядчика оставьте на пики до проверки двухдневного запуска.</p><button onclick="this.closest('dialog').close()">Закрыть</button></dialog>
+<script>
+const $=id=>document.getElementById(id),fmt=n=>n.toLocaleString('ru-RU',{maximumFractionDigits:2});
+
+function tabs(id,initial,render){let a=[...$(id).children];a.forEach((b,k)=>b.onclick=()=>{a.forEach(x=>x.setAttribute('aria-pressed',x===b));render(k)});a[initial].click()}
+let w=[92,127,176],h=[9,14,18],names=['Июнь','Июль','Август'];
+tabs('months',2,k=>{ $('warm').textContent=w[k];$('hot').textContent=h[k];$('ratio').textContent=fmt(+(w[k]/h[k]).toFixed(1));$('chart').innerHTML=w.slice(0,k+1).map((v,j)=>'<div class="bar '+(j===k?'active':'')+'">'+names[j]+'<div class="track"><i style="width:'+v/1.76+'%"></i></div>'+v+'</div>').join('');$('growth').textContent=k?'К июню поток тёплых контактов вырос на '+Math.round((w[k]/92-1)*100)+'%, горячих заявок — на '+Math.round((h[k]/9-1)*100)+'%.':'Июнь — точка отсчёта. Выберите июль или август, чтобы увидеть рост.'})
+tabs('types',0,k=>{$('funnel').innerHTML=(k?[82,61,43]:[64,18,7]).map((v,j)=>'<div class="row">'+['Начали диалог','Оформили заказ или внесли деньги','Оплатили полностью за 14 дней'][j]+'<span>'+v+'</span></div><div class="track"><i style="width:'+v+'%"></i></div>').join('')})
+let s=$('staff');s.oninput=()=>{let n=+s.value,d=7*n-48;$('count').value=n;$('hours').textContent=fmt(48/n);$('base').textContent=Math.ceil(n*7/5);$('status').textContent=(d<0?'Дефицит':n===7?'Баланс':'Резерв')+' · '+(d>0?'+':'')+d+' ч в день'};s.oninput()
+
+const blocks=[...document.querySelectorAll('main>section')], links=[...$('chapters').children],pager=$('pager');
+let active=-1,start=null,swiped=false;pager.addEventListener("click",e=>{if(swiped){e.preventDefault();e.stopImmediatePropagation();swiped=false}},true);
+function update(){
+ const last=document.documentElement.scrollHeight-innerHeight;
+ const idx=scrollY>=last-2?5:Math.max(0,blocks.findLastIndex(el=>el.getBoundingClientRect().top<=Math.min(220,innerHeight*.31)));
+ $('progress').style.transform='scaleX('+Math.min(1,scrollY/last)+')';
+ if(active===idx)return;
+ active=idx;
+ links.forEach((a,i)=>{if(i===idx)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});
+ $('toc').textContent='0'+(idx+1)+' '+links[idx].lastChild.textContent;
+ $('back').disabled=!idx;$('next').disabled=idx===5;
+}
+function menu(on){$('chapters').classList.toggle('open',on);$('toc').setAttribute('aria-expanded',on)}
+$('toc').onclick=()=>menu(!$('chapters').classList.contains('open'));
+document.addEventListener('click',e=>{if(!e.target.closest('#toc'))menu(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')menu(false)});
+function jump(d){menu(false);const block=blocks[active+d];if(block)block.scrollIntoView()}
+$('back').onclick=()=>jump(-1);$('next').onclick=()=>jump(1);
+pager.addEventListener('touchstart',e=>{swiped=false;start=e.touches.length===1?e.touches[0]:null},{passive:true});
+pager.addEventListener('touchend',e=>{if(!start)return;let t=e.changedTouches[0],x=t.clientX-start.clientX,y=t.clientY-start.clientY;start=null;if(Math.hypot(x,y)<10&&e.cancelable){e.preventDefault();e.target.closest("button")?.click();swiped=true;setTimeout(()=>swiped=false,300);return}if(Math.abs(x)>38&&Math.abs(x)>Math.abs(y)*1.6){swiped=true;setTimeout(()=>swiped=false,350);if(e.cancelable)e.preventDefault();jump(x<0?1:-1)}},{passive:false});
+window.addEventListener('scroll',update,{passive:true});window.addEventListener('resize',update);update();
+document.querySelectorAll('#art g').forEach((g,i)=>g.style.setProperty('--delay',i*25+'ms'));
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('seen');observer.unobserve(e.target)}}),{threshold:.12});
+blocks.forEach(b=>observer.observe(b));
+s.addEventListener('input',()=>{$('status').dataset.state=s.value<7?'low':s.value>7?'high':'ok'});
+</script></html>
+
+
+
+
+
